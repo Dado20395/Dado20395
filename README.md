@@ -2,7 +2,7 @@
 
 ### AI Specialist · Machine Learning e Computer Vision
 
-Sviluppo applicazioni di Intelligenza Artificiale: dall'addestramento di modelli di deep learning ai sistemi di Computer Vision end-to-end, fino alle web app che integrano modelli di linguaggio (LLM) e all'analisi e visualizzazione dei dati. Specializzazione AI Specialist, con esperienza pratica nell'analisi video sportiva. Il mio interesse è lo sport: i dati, il movimento e la performance degli atleti, e come l'AI può aiutare a misurarli e a capirli.
+Sviluppo applicazioni di Intelligenza Artificiale: dall'addestramento di modelli di deep learning ai sistemi di Computer Vision end-to-end, fino alle web app che integrano modelli di linguaggio (LLM) e all'analisi e visualizzazione dei dati. Specializzazione AI Specialist, con esperienza pratica nell'analisi video sportiva. Lo sport è il campo in cui lavoro e che mi appassiona, ma le stesse competenze servono ovunque ci sia da riconoscere, misurare e capire ciò che accade in un video o nei dati.
 
 Mi muovo lungo l'intero ciclo: capire il problema → costruire ed etichettare i dati → addestrare e validare i modelli → integrarli in un sistema → restituire risultati leggibili e visualizzabili.
 
@@ -71,8 +71,8 @@ Strumento di Computer Vision per l'analisi multimodale di immagini: estrazione d
 
 ## 🎓 Formazione e certificazioni
 
-- **Diploma di Specializzazione Tecnica Superiore (5° livello EQF) — Artificial Intelligence Specialist**
-  Qualifica rilasciata: **Tecnico Superiore Data Manager** · ITS Turismo Marche · 2024–2026
+- **Corso di Alta Specializzazione ITS — Artificial Intelligence Specialist**
+  Qualifica rilasciata: **Tecnico Superiore Data Manager** (5° livello EQF) · ITS Turismo Marche · 2024–2026
 - Machine Learning Specialization (Supervised ML · Advanced Learning Algorithms · Unsupervised, Recommenders & RL) · Stanford University & DeepLearning.AI — Coursera · 2025
 - ICDL Essentials · AICA
 
