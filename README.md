@@ -73,6 +73,7 @@ Strumento di Computer Vision per l'analisi multimodale di immagini: estrazione d
 
 - **Corso di Alta Specializzazione ITS — Artificial Intelligence Specialist**
   Qualifica rilasciata: **Tecnico Superiore Data Manager** (5° livello EQF) · ITS Turismo Marche · 2024–2026
+- Corso in Match & Training Analysis (attestato di frequenza) · K-Sport World · 2026
 - Machine Learning Specialization (Supervised ML · Advanced Learning Algorithms · Unsupervised, Recommenders & RL) · Stanford University & DeepLearning.AI — Coursera · 2025
 - ICDL Essentials · AICA
 
